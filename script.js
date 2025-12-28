@@ -1,0 +1,16 @@
+let a = document.getElementById("img");
+function myfunon() {
+    a.style.animationDuration = "3s";
+}
+function myfunoff() {
+    a.style.animationDuration = "0s";
+}
+function myfun2() {
+    a.style.animationDuration = "1s";
+}
+function myfun3() {
+    a.style.animationDuration = "0.5s";
+}
+function myfun4() {
+    a.style.animationDuration = "0.1s";
+}
